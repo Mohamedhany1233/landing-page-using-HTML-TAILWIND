@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+:root {
+  --main: #cf2f5c;
+  --secondary: #431b4b;
+  --dark: #1E1E1E;
+  --gray: #666666;
+  --light: #F9F9F9;
+  --border: #E0E0E0;
+  --danger: #E53935;
+  --success: #43A047;
+}
+.font-archivo-black {
+  font-family: "Archivo Black", sans-serif;
+}
+
+.img-container img {
+  animation: spaceEffect alternate infinite 4s ease-in-out;
+}
+
+@keyframes spaceEffect {
+  from {
+    transform: translateY(-20px);
+  }
+  to {
+    transform: translateY(10px);
+  }
+}
